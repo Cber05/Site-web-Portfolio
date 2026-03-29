@@ -1,0 +1,118 @@
+:root {
+    --couleur1: #0077FF;
+    --couleur2: #00FFFF;
+    --couleur3: #00FF77;
+    --border-color: #FFFFFF;
+    --text-color: #FFFFFF;
+    --text-color-hover: gray;}
+html {
+    background-color: var(--couleur1);
+    color: var(--text-color);
+}
+p, h1, h2, label, legend {
+    color: var(--text-color);
+    margin: 5px;
+}
+ul.nav, a.head {
+    font-family: 'texte', sans-serif;
+    list-style: none;
+    background-color: var(--couleur1);
+    color: var(--text-color);
+    font-size: 22px;
+    font-weight: bold;
+    padding: 15px 30px;
+    border-radius: 8px;
+    display: flex;
+    justify-self: center;
+}
+
+a,button {
+    font-family: 'texte', sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    transition: 0.3s;
+    border: 2px solid var(--border-color);
+    margin: 5px;
+    background-color: var(--couleur1);
+    color: var(--text-color);
+    display: inline-block;
+    text-align: center;
+}
+a.selection , button.select_comp, button.select_real{
+    background-color: var(--couleur3);
+    color: var(--text-color);
+    padding: 15px 30px;
+    border-radius: 8px;
+}
+a:hover ,button:hover{
+    background-color: var(--couleur2);
+    color: var(--text-color-hover);
+}
+h1 {
+    font-size: 48px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+table{
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    width: max-content;
+}
+td.tab{
+    width: 276px;
+}
+a.tab{
+    width: 202px;
+}
+div.formation {
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    width: 537px;
+}
+p{
+    text-align: center;
+    font-size: 22px;
+}
+li{
+    font-size: 22px;
+}
+
+ul.nav {
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    justify-content: center;
+    width: max-content;
+    margin: 22px auto;
+}
+button.competence, button.select_comp {
+    width: 220px;
+}
+button.real, button.select_real {
+    width: 428px;
+}
+div.conteneur {
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    margin: 20px;
+    align-items: center;
+}
+.contenu {
+    margin: 10px;
+}
+img,video {
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    border-radius: 8px;
+}
